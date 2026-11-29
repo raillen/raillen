@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-11-28T17:10:56.799864+00:00",
+  "generated_at": "2026-11-29T17:09:34.029040+00:00",
   "window_days": 30,
   "owners": [
     "raillen",
     "poppy-team",
     "wasd-lat"
   ],
-  "commits": 79,
-  "active_repositories": 6,
-  "public_projects": 13,
+  "commits": 221,
+  "active_repositories": 7,
+  "public_projects": 14,
   "top_languages": [
     [
       "Rust",
-      93.1997295960201
+      89.57150995153708
     ],
     [
       "TypeScript",
-      2.573079852815521
+      6.093699843710871
     ],
     [
       "C++",
-      1.6840155162360495
+      1.6184576202624674
     ],
     [
       "HTML",
-      0.747387905827802
+      0.7523780072600871
     ],
     [
       "Svelte",
-      0.7165847439801715
+      0.6886884522600641
     ]
   ],
   "top_repositories": [
-    "raillen/charscraft",
     "raillen/polycraft",
+    "raillen/charscraft",
+    "raillen/flora-gen",
     "raillen/charcraft",
-    "raillen/photocraft-ai-diffusion",
-    "raillen/petunia-engine"
+    "raillen/photocraft-ai-diffusion"
   ]
 }
