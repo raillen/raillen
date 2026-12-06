@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-05T17:29:41.249037+00:00",
+  "generated_at": "2026-12-06T17:27:24.705602+00:00",
   "window_days": 30,
   "owners": [
     "raillen",
     "poppy-team",
     "wasd-lat"
   ],
-  "commits": 462,
+  "commits": 472,
   "active_repositories": 10,
   "public_projects": 18,
   "top_languages": [
     [
       "Rust",
-      75.26488299627272
+      72.83714403891933
     ],
     [
       "TypeScript",
-      21.458776986228294
-    ],
-    [
-      "C++",
-      1.3809422423220528
-    ],
-    [
-      "CSS",
-      0.374141266876658
+      22.394486384738098
     ],
     [
       "HTML",
-      0.3448270809283299
+      1.8489396117464387
+    ],
+    [
+      "C++",
+      1.3363986630846254
+    ],
+    [
+      "CSS",
+      0.36207299156697614
     ]
   ],
   "top_repositories": [
+    "raillen/vehiclecraft",
     "raillen/mixer3d",
     "raillen/retrocraft",
     "raillen/flora-gen",
-    "raillen/propcraft",
-    "raillen/vehiclecraft"
+    "raillen/propcraft"
   ]
 }
