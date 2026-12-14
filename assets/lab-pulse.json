@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-13T00:33:13.843060+00:00",
+  "generated_at": "2026-12-14T00:08:36.410473+00:00",
   "window_days": 30,
   "owners": [
     "raillen",
     "poppy-team",
     "wasd-lat"
   ],
-  "commits": 582,
+  "commits": 626,
   "active_repositories": 13,
   "public_projects": 21,
   "top_languages": [
     [
       "Rust",
-      62.98546712081994
+      58.75825660168432
     ],
     [
       "TypeScript",
-      29.72638468599215
+      34.29346199055986
     ],
     [
       "JavaScript",
-      2.2737638847556236
+      2.1211623553705623
     ],
     [
       "HTML",
-      1.947741092282775
+      1.8243717409509874
     ],
     [
       "Python",
-      1.6105065429646446
+      1.5998380815870687
     ]
   ],
   "top_repositories": [
+    "raillen/charcraft-human",
     "raillen/vehiclecraft",
-    "raillen/mua2",
-    "raillen/mega-robotz",
-    "raillen/retrocraft",
-    "raillen/propcraft"
+    "raillen/flora-gen",
+    "raillen/propcraft",
+    "raillen/mega-robotz"
   ]
 }
