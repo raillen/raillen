@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-15T05:39:57.167942+00:00",
+  "generated_at": "2026-12-16T03:56:54.782415+00:00",
   "window_days": 30,
   "owners": [
     "raillen",
     "poppy-team",
     "wasd-lat"
   ],
-  "commits": 674,
+  "commits": 689,
   "active_repositories": 13,
   "public_projects": 21,
   "top_languages": [
     [
       "Rust",
-      55.6899043485458
+      57.299612080102015
     ],
     [
       "TypeScript",
-      37.57194241978537
+      36.70076573094057
     ],
     [
       "JavaScript",
-      2.0174383726500027
-    ],
-    [
-      "HTML",
-      1.7421158272818167
+      2.082879804916918
     ],
     [
       "Python",
-      1.5562230141976579
+      1.5784043419349723
+    ],
+    [
+      "CSS",
+      0.9463697819306619
     ]
   ],
   "top_repositories": [
-    "raillen/mua2",
     "raillen/vehiclecraft",
-    "raillen/retrocraft",
+    "raillen/mega-robotz",
     "raillen/flora-gen",
-    "raillen/propcraft"
+    "raillen/movie-downloader",
+    "raillen/photocraft-ai-diffusion"
   ]
 }
