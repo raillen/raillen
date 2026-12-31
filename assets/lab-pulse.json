@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-30T16:31:21.199483+00:00",
+  "generated_at": "2026-12-31T16:45:44.081503+00:00",
   "window_days": 30,
   "owners": [
     "raillen",
     "poppy-team",
     "wasd-lat"
   ],
-  "commits": 219,
+  "commits": 223,
   "active_repositories": 9,
-  "public_projects": 17,
+  "public_projects": 18,
   "top_languages": [
     [
       "Rust",
-      83.58475195780206
+      82.31134202313913
     ],
     [
       "TypeScript",
-      8.622357057219443
-    ],
-    [
-      "JavaScript",
-      2.9279183884403244
-    ],
-    [
-      "Python",
-      1.866906662516696
+      8.490995835469125
     ],
     [
       "C++",
-      1.1927562907108658
+      2.813561772847103
+    ],
+    [
+      "JavaScript",
+      2.794203001098096
+    ],
+    [
+      "Python",
+      1.7910420722023854
     ]
   ],
   "top_repositories": [
+    "raillen/screenqueen",
     "raillen/photocraft-ai-diffusion",
     "raillen/weaponscraft",
     "raillen/relatividade-cpp",
-    "raillen/movie-downloader",
-    "raillen/mua2"
+    "raillen/movie-downloader"
   ]
 }
