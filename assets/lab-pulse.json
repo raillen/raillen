@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-31T16:45:44.081503+00:00",
+  "generated_at": "2027-01-01T16:55:42.908629+00:00",
   "window_days": 30,
   "owners": [
     "raillen",
     "poppy-team",
     "wasd-lat"
   ],
-  "commits": 223,
+  "commits": 120,
   "active_repositories": 9,
   "public_projects": 18,
   "top_languages": [
     [
       "Rust",
-      82.31134202313913
+      82.1196371582236
     ],
     [
       "TypeScript",
-      8.490995835469125
+      8.471220125711175
     ],
     [
       "C++",
-      2.813561772847103
+      3.0347845518721237
     ],
     [
       "JavaScript",
-      2.794203001098096
+      2.787695242923997
     ],
     [
       "Python",
-      1.7910420722023854
+      1.7868706971516288
     ]
   ],
   "top_repositories": [
